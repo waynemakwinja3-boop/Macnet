@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MacNet</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_systems">Systems</string>
+    <string name="nav_code">Code Lab</string>
+    <string name="nav_research">Research</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_open_history">Open research history</string>
+    <string name="cd_new_chat">Start new research thread</string>
+    <string name="cd_send_prompt">Send prompt to Gemini AI</string>
+    <string name="cd_stop_generation">Stop generating response</string>
+    <string name="cd_copy_code">Copy code snippet</string>
+    <string name="cd_bookmark_snippet">Bookmark snippet</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_hero_architecture">Computer CPU processor architecture illustration</string>
+    <string name="cd_banner_coding">Software engineering and code architecture illustration</string>
+    <string name="cd_banner_research">Technical research prisms illustration</string>
+    <string name="cd_card_hardware">Computer motherboard and memory hardware illustration</string>
+    <string name="cd_macnet_logo">MacNet logo</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="snippet_saved">Snippet saved to bookmarks</string>
+    <string name="snippet_removed">Snippet removed from bookmarks</string>
+    <string name="lesson_completed">Module marked complete</string>
+</resources>

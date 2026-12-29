@@ -1,0 +1,6 @@
+{
+  "name": "MacNet",
+  "description": "Explore how computers work, master programming and algorithms, and research technical topics with Gemini AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
